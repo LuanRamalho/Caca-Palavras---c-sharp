@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Caça-Palavras\bin\Debug\net10.0-windows\Jogo de Caça-Palavras.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Caça-Palavras\bin\Debug\net10.0-windows\Jogo de Caça-Palavras.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Caça-Palavras\bin\Debug\net10.0-windows\Jogo de Caça-Palavras.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Caça-Palavras\bin\Debug\net10.0-windows\Jogo de Caça-Palavras.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Caça-Palavras\bin\Debug\net10.0-windows\Jogo de Caça-Palavras.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Caça-Palavras\obj\Debug\net10.0-windows\Jogo de Caça-Palavras.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Caça-Palavras\obj\Debug\net10.0-windows\Jogo de Caça-Palavras.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Caça-Palavras\obj\Debug\net10.0-windows\Jogo de Caça-Palavras.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Caça-Palavras\obj\Debug\net10.0-windows\Jogo de Caça-Palavras.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Caça-Palavras\obj\Debug\net10.0-windows\Jogo de Caça-Palavras.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Caça-Palavras\obj\Debug\net10.0-windows\refint\Jogo de Caça-Palavras.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Caça-Palavras\obj\Debug\net10.0-windows\Jogo de Caça-Palavras.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Caça-Palavras\obj\Debug\net10.0-windows\Jogo de Caça-Palavras.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Caça-Palavras\obj\Debug\net10.0-windows\ref\Jogo de Caça-Palavras.dll

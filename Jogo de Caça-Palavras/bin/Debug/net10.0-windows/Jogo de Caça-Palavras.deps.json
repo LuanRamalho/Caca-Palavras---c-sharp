@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Jogo de Caça-Palavras/1.0.0": {
+        "runtime": {
+          "Jogo de Caça-Palavras.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Jogo de Caça-Palavras/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
